@@ -15,7 +15,7 @@
 
 **OtherDetailPage**: Detailseite einer anderen Person der Gruppe
 
-**AvatarRow**: Darstellung der eigenen Person in der Topposition
+**AvatarRow**: Darstellung der eigenen Person in der Top-Position
 
 **AvatarRowConsensed**: kompakte Darstellung einer Person in einer Liste
 
