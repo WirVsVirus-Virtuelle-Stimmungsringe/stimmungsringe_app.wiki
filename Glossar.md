@@ -3,6 +3,14 @@
 
 **Sentiment**: Gefühlsstatus (Wettersymbol)
 
+**OnboardingStartPage**: Erste Seite, falls der Benutzer sich noch in keiner Gruppe befindet.
+
+**OnboardingCreateGroupPage**: Funktion zum Erstellen einer Gruppe
+
+**OnboardingJoinGroupPage**: Funktion zum Beitreten zu einer Gruppe
+
+**UserSettingsPage**: Einstellungsseite des eingeloggten Benutzers
+
 **MyDetailPage**: Detailseite des eingeloggten Benutzers
 
 **OtherDetailPage**: Detailseite einer anderen Person der Gruppe
@@ -10,3 +18,5 @@
 **AvatarRow**: Darstellung der eigenen Person in der Topposition
 
 **AvatarRowConsensed**: kompakte Darstellung einer Person in einer Liste
+
+
