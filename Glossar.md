@@ -19,5 +19,7 @@
 
 **AvatarRowConsensed**: kompakte Darstellung einer Person in einer Liste
 
-**Inbox**: Alle Nachrichten, die ein Benutzer erhalten hat.
+**Message**: Nachricht von einem Benutzer an einen anderen Benutzer
+
+**Inbox**: alle Nachrichten, die ein Benutzer erhalten hat
 
