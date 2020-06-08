@@ -1,3 +1,3 @@
-Welcome to the f* wiki!
+Welcome to the fam wiki!
 
-[[Glossar|Glossar]]
+* [[Glossar|Glossar]]
