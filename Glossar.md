@@ -21,7 +21,7 @@
 
 **Message**: Nachricht von einem Benutzer an einen anderen Benutzer
 
-**MessageFullPage**: Nachricht in Komplettansicht anzeigen
+**MessageViewPage**: Nachricht in Komplettansicht anzeigen
 
 **Inbox**: alle Nachrichten, die ein Benutzer erhalten hat
 
