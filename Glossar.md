@@ -21,6 +21,8 @@
 
 **Message**: Nachricht von einem Benutzer an einen anderen Benutzer
 
+**MessageFullPage**: Nachricht in Komplettansicht anzeigen
+
 **Inbox**: alle Nachrichten, die ein Benutzer erhalten hat
 
 **Signin**: Prozess der Identifikation eines Benutzer anhand der ID des verwendetet Gerätes, ggfs. Erstellen eines Benutzers
